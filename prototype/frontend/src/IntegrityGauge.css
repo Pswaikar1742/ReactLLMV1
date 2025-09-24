@@ -1,0 +1,280 @@
+/* Integrity Gauge Styles */
+.integrity-gauge-container {
+  padding: 25px;
+  background: white;
+}
+
+.gauge-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0 0 25px 0;
+  text-align: center;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 15px;
+}
+
+/* Gauge Image */
+.gauge-image-container {
+  text-align: center;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.gauge-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Fallback Gauge */
+.gauge-fallback {
+  padding: 20px;
+  text-align: center;
+}
+
+.gauge-bar {
+  width: 100%;
+  height: 20px;
+  background: #ecf0f1;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.gauge-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #e74c3c 0%, #f39c12 50%, #27ae60 100%);
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.gauge-score {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0;
+}
+
+/* Score Breakdown */
+.scores-breakdown {
+  margin-bottom: 25px;
+}
+
+.breakdown-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 15px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.scores-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.score-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 3px solid #3498db;
+  transition: all 0.2s ease;
+}
+
+.score-item:hover {
+  background: #e9ecef;
+  transform: translateX(3px);
+}
+
+.score-category {
+  flex: 1;
+}
+
+.category-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.score-status {
+  display: flex;
+  align-items: center;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid currentColor;
+  opacity: 0.9;
+}
+
+.status-icon {
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.status-text {
+  text-transform: capitalize;
+}
+
+/* Overall Assessment */
+.overall-assessment {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #e9ecef;
+}
+
+.assessment-header h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 15px 0;
+  text-align: center;
+}
+
+.assessment-content {
+  display: flex;
+  justify-content: center;
+}
+
+.assessment-result {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  text-align: left;
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 300px;
+}
+
+.assessment-icon {
+  font-size: 1.5rem;
+  margin-top: 2px;
+}
+
+.assessment-result strong {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.assessment-result p {
+  font-size: 0.9rem;
+  margin: 0;
+  line-height: 1.4;
+  opacity: 0.8;
+}
+
+/* Risk Level Specific Styles */
+.risk-high {
+  background: linear-gradient(135deg, #ffebee, #ffcdd2);
+  border: 1px solid #ef5350;
+  color: #c62828;
+}
+
+.risk-medium {
+  background: linear-gradient(135deg, #fff8e1, #ffecb3);
+  border: 1px solid #ffb74d;
+  color: #ef6c00;
+}
+
+.risk-low {
+  background: linear-gradient(135deg, #f1f8e9, #c8e6c9);
+  border: 1px solid #66bb6a;
+  color: #2e7d32;
+}
+
+.risk-minimal {
+  background: linear-gradient(135deg, #e8f5e8, #c8e6c9);
+  border: 1px solid #4caf50;
+  color: #1b5e20;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .integrity-gauge-container {
+    padding: 20px;
+  }
+  
+  .gauge-title {
+    font-size: 1.2rem;
+  }
+  
+  .breakdown-title {
+    font-size: 1rem;
+  }
+  
+  .score-item {
+    padding: 10px 12px;
+  }
+  
+  .category-name {
+    font-size: 0.85rem;
+  }
+  
+  .status-indicator {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+  
+  .assessment-result {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  
+  .assessment-icon {
+    align-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .integrity-gauge-container {
+    padding: 15px;
+  }
+  
+  .gauge-title {
+    font-size: 1.1rem;
+  }
+  
+  .scores-list {
+    gap: 8px;
+  }
+  
+  .score-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 10px;
+  }
+  
+  .overall-assessment {
+    padding: 15px;
+  }
+  
+  .assessment-result {
+    padding: 12px;
+  }
+  
+  .assessment-result strong {
+    font-size: 1rem;
+  }
+  
+  .assessment-result p {
+    font-size: 0.85rem;
+  }
+}
