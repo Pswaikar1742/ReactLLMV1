@@ -1,0 +1,411 @@
+.director-profile {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+.director-info h1 {
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.director-meta {
+  display: flex;
+  gap: 1rem;
+}
+
+.company-tag, .role-tag {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.company-tag {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.role-tag {
+  background: #27ae60;
+  color: white;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.action-btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.export-btn {
+  background: #3498db;
+  color: white;
+}
+
+.refresh-btn {
+  background: #95a5a6;
+  color: white;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.profile-content {
+  display: grid;
+  gap: 2rem;
+}
+
+.basic-info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.info-card {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  border-left: 5px solid #3498db;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.card-icon {
+  font-size: 1.5rem;
+}
+
+.card-header h3 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 1.3rem;
+}
+
+.card-content {
+  line-height: 1.6;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #34495e;
+  flex: 1;
+}
+
+.info-value {
+  flex: 2;
+  color: #2c3e50;
+  text-align: right;
+}
+
+.companies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.company-item {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #e67e22;
+}
+
+.company-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.company-header strong {
+  color: #2c3e50;
+}
+
+.company-role {
+  background: #e67e22;
+  color: white;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+}
+
+.company-details {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}
+
+.company-tenure, .company-address {
+  margin: 0.3rem 0;
+}
+
+.litigation-card {
+  border-left-color: #e74c3c;
+}
+
+.litigation-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.litigation-stat {
+  text-align: center;
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.stat-number {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #e74c3c;
+}
+
+.stat-label {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.litigation-details {
+  background: #fff5f5;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #e74c3c;
+  margin-top: 1rem;
+}
+
+.litigation-details h4 {
+  margin-top: 0;
+  color: #c0392b;
+}
+
+.litigation-type {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  background: #ecf0f1;
+  border-radius: 5px;
+}
+
+.ownership-card {
+  border-left-color: #9b59b6;
+}
+
+.ownership-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.ownership-item {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  border: 2px solid #ecf0f1;
+}
+
+.ownership-label {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.ownership-percentage {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #9b59b6;
+}
+
+.regulatory-card {
+  border-left-color: #f39c12;
+}
+
+.regulatory-status div {
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  background: #fff8e1;
+  border-radius: 5px;
+}
+
+.rpt-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.rpt-item {
+  background: #f1f2f6;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+}
+
+.rpt-details {
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
+
+.experience-item {
+  background: #f8f9fa;
+  padding: 1rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  border-left: 4px solid #27ae60;
+}
+
+.integrity-score-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  border-left: 5px solid #f39c12;
+}
+
+.integrity-score-section h3 {
+  margin-bottom: 2rem;
+  color: #2c3e50;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.score-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.score-item {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 2px solid #ecf0f1;
+}
+
+.score-label {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  text-transform: capitalize;
+}
+
+.score-bar-container {
+  background: #ecf0f1;
+  height: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.score-bar {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.8s ease;
+}
+
+.score-status {
+  font-weight: 600;
+  text-align: right;
+}
+
+.no-director {
+  text-align: center;
+  padding: 4rem;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.no-director h3 {
+  color: #95a5a6;
+  margin-bottom: 1rem;
+}
+
+.no-director p {
+  color: #bdc3c7;
+}
+
+@media (max-width: 768px) {
+  .director-profile {
+    padding: 1rem;
+  }
+  
+  .profile-header {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+  
+  .director-info h1 {
+    font-size: 2rem;
+  }
+  
+  .director-meta {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .companies-grid,
+  .ownership-grid,
+  .rpt-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .litigation-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .info-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .info-value {
+    text-align: left;
+  }
+}

@@ -7,3 +7,11 @@ openpyxl==3.1.2
 PyMuPDF==1.23.8
 python-multipart==0.0.6
 pathlib==1.0.1
+langchain==0.1.0
+langchain-google-genai==0.0.6
+chromadb==0.4.18
+sentence-transformers==2.2.2
+numpy==1.24.3
+faiss-cpu==1.7.4
+tiktoken==0.5.2
+langchain-community==0.0.10
